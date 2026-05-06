@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "responseCode": {
+      "type": "integer"
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer" },
+          "name": { "type": "string" },
+          "price": { "type": "string" },
+          "brand": { "type": "string" }
+        },
+        "required": ["id", "name", "price"]
+      }
+    }
+  },
+  "required": ["responseCode", "products"]
+}
